@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-11-30 | [クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-11-29 | [上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-28 | [旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
