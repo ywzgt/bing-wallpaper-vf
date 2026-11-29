@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-11-30 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-GB9867775795_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-11-29 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-28 | [Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
