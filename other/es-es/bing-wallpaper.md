@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-11-30 | [El Quiraing, Trotternish, Isla de Skye, Escocia (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-11-29 | [Puente de Sommarøy visto desde arriba, Tromsø, Noruega (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-28 | [Casco antiguo y río Moldava, Praga, Chequia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
