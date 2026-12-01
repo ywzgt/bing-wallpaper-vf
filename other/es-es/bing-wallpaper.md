@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-01 | [Pingüinos emperador, Tierra de la Reina Maud, Antártida (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-11-30 | [El Quiraing, Trotternish, Isla de Skye, Escocia (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-29 | [Puente de Sommarøy visto desde arriba, Tromsø, Noruega (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
