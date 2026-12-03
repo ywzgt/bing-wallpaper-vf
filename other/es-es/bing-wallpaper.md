@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-03 | [Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-02 | [La ciudad histórica de La Valeta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-01 | [Pingüinos emperador, Tierra de la Reina Maud, Antártida (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

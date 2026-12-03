@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-04 | [チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-02 | [歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-01 | [コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
