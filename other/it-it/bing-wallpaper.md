@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-05 | [Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-04 | [Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-03 | [Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
