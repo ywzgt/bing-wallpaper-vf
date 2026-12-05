@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-06 | [Canal de manguezal de Bowman's Beach, Ilha de Sanibel, Flórida, EUA  (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-05 | [Fêmea de guepardo e filhote, Samburu, Quênia (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_PT-BR0231011800_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-04 | [Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia (© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_PT-BR4607538254_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
