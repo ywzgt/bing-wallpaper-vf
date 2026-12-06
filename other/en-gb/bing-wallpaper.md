@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-07 | [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_EN-GB6153173745_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-06 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-GB6051247615_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-05 | [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

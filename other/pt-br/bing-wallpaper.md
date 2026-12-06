@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-07 | [Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_PT-BR5392580478_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-06 | [Canal de manguezal de Bowman's Beach, Ilha de Sanibel, Flórida, EUA  (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-05 | [Fêmea de guepardo e filhote, Samburu, Quênia (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_PT-BR0231011800_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
