@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-07 | [モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-06 | [ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-05 | [ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
