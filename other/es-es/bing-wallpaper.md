@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-07 | [Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-06 | [Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-05 | [Canal de manglares de Bowman's Beach, Isla de Sanibel, Florida, EE. UU. (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
