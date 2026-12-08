@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-08 | [Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-07 | [Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-06 | [Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

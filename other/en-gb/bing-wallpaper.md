@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-09 | [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-08 | [Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-07 | [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_EN-GB6153173745_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
