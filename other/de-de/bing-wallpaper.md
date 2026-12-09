@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-09 | [Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-08 | [Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-07 | [Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

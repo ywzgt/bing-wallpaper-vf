@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-09 | [アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-08 | [オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-07 | [モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
