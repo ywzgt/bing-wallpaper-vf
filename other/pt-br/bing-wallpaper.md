@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-11 | [Gamo ao amanhecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_PT-BR7829555728_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-10 | [Templo de Apolo em Side, Antália, Turquia (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-09 | [Floresta coberta de neve sob a aurora boreal, Levi, Lapônia, Finlândia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
