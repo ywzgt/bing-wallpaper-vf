@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-11 | [Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-10 | [Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-09 | [Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
