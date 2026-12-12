@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-12 | [Flor de Pascua (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-11 | [Vista panorámica de los picos del Himalaya desde Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_ES-ES7532553846_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-10 | [Gamo al amanecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
