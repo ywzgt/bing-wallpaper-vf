@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-13 | [Cavalli islandesi al tramonto (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-12 | [Stella di Natale (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-11 | [Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
