@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-14 | [Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-13 | [Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-12 | [Weihnachtsstern (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-14 | [Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-13 | [Cavalli islandesi al tramonto (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-12 | [Stella di Natale (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
