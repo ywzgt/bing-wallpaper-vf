@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-16 | [Mercado de Natal no desfiladeiro de Ravenna, Floresta Negra, Alemanha (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_PT-BR3412846218_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-15 | [Um pintarroxo-de-queixo-preto pousado em um amieiro durante uma tempestade de neve em Nova York, EUA (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_PT-BR1970292711_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-14 | [Cavalos islandeses ao pôr do sol (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_PT-BR7127236673_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

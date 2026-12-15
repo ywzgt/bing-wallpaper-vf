@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-15 | [Mercadillo navideño en el desfiladero de Ravenna, Selva Negra, Alemania (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_ES-ES8216739910_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-14 | [Pardillo sizerín posado en un aliso durante una nevada en Nueva York, EE. UU. (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-13 | [Caballos islandeses al atardecer (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
