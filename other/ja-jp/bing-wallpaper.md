@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-16 | [朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-15 | [ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-14 | [吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

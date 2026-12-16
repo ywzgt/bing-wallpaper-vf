@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-16 | [Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-15 | [Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-14 | [Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

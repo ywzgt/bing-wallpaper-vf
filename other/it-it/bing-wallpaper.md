@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-16 | [Foresta di abeti rossi e montagne all'alba, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-15 | [Mercatino di Natale nella Gola di Ravenna, Foresta Nera, Germania (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-14 | [Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
