@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-18 | [Primeira Ponte sobre o Rio Tadami, província de Fukushima, Japão (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_PT-BR3274788329_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-17 | [Floresta de abetos e montanhas ao nascer do sol, Pokljuka, Eslovênia (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-16 | [Mercado de Natal no desfiladeiro de Ravenna, Floresta Negra, Alemanha (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_PT-BR3412846218_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
