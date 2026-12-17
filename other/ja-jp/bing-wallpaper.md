@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-18 | [ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-17 | [第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-16 | [朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
