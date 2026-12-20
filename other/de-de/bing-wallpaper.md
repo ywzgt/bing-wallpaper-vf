@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-20 | [Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-19 | [Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-18 | [Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
