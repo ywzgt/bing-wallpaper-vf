@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-21 | [北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-20 | [ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-19 | [木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
