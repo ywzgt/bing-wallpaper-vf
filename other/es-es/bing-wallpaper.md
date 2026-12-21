@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-21 | [El Puente de los Diecisiete Arcos sobre el lago Kunming, en el Palacio de Verano de Pekín, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-20 | [Aurora boreal sobre Hamnøy, en Noruega (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-19 | [Dos pandas gigantes trepando a un árbol, Sichuan, China (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
