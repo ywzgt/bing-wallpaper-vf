@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-23 | [エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-22 | [: ク���スマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-22 | [: クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
