@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-23 | [Luzes festivas no farol Cape Neddick, em York, Maine, EUA (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-22 | [Florianópolis, Praia do Campeche, Brasil (© MaRabelo/Getty Images)](https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-21 | [Aurora boreal sobre Hamnøy, na Noruega (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_PT-BR3310405207_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
