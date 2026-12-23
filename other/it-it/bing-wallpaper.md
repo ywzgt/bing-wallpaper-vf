@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-23 | [Il ristorante The Dome a Edimburgo, Scozia (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-22 | [Luci di Natale sul faro di Cape Neddick, York, Maine, USA (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_IT-IT6472449638_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-21 | [Ponte dei Diciassette Archi, lago Kunming, Palazzo d’Estate di Pechino, Cina (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
