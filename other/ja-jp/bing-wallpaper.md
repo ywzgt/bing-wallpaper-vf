@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-25 | [冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-24 | [ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-23 | [エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
