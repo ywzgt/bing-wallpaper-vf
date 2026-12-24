@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-24 | [Bolas de nieve en un mercadillo navideño de Salzburgo, Austria (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_ES-ES9105881802_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-23 | [Restaurante The Dome, en Edimburgo, Escocia (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_ES-ES9018297415_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-22 | [Luces navideñas en el faro de Cape Neddick, en York, Maine, EE. UU. (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-24 | [Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-23 | [Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-22 | [Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
