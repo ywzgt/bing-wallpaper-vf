@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-26 | [Rena no inverno, Lapônia, Finlândia (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_PT-BR4546883431_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-25 | [Globos de neve em um mercado de Natal em Salzburgo, Áustria (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_PT-BR6414774662_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-24 | [Restaurante The Dome, em Edimburgo, Escócia (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
