@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-27 | [Peak District National Park, Derbyshire (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-GB3903921341_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-26 | [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-25 | [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
