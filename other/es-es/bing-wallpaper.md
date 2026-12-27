@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-27 | [Aurora boreal sobre Ilulissat, Groenlandia (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-26 | [Parque nacional de Peak District, Derbyshire, Inglaterra (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-25 | [Reno en invierno, Laponia, Finlandia (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
