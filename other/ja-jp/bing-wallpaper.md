@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-28 | [サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-27 | [イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-26 | [ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
