@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-28 | [Templo Sas Bahu, Fuerte de Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_ES-ES1141504065_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-27 | [Aurora boreal sobre Ilulissat, Groenlandia (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-26 | [Parque nacional de Peak District, Derbyshire, Inglaterra (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
