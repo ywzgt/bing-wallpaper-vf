@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-29 | [Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-28 | [Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-27 | [Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
