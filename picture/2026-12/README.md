@@ -1,5 +1,5 @@
 ## Bing Wallpaper (2026-12)
-![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&w=1000)Today: [卡���肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&w=1000)Today: [卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 |      |      |      |
 | :----: | :----: | :----: |
 |![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-30 [download 4k](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)|![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-30 [download 4k](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)|![](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-29 [download 4k](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)|

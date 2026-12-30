@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-31 | [大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-30 | [ロッカ・カラーショ城、アブルッツォ州、イタリア (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-29 | [チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
