@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-31 | [Fuochi d’artificio a Capodanno, Torino (© MartiBstock/ShutterStock)](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-30 | [Castello di Rocca Calascio, Abruzzo, Italia (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_IT-IT3995748763_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-29 | [Colline di Cioccolato, isola di Bohol, Filippine (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

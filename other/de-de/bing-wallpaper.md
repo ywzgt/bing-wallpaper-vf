@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-31 | [Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_DE-DE7304061780_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-30 | [Burg Rocca Calascio, Abruzzen, Italien (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-29 | [Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
