@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-02 | [Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_FR-FR9684756032_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2027-01-01 | [Lions au repos, parc national de Serengeti, Tanzanie (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-31 | [Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

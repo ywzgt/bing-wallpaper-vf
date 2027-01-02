@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-03 | [Maciço do Mont Blanc refletido nos Lagos de Chéserys, Chamonix, Alta Saboia, França (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2027-01-02 | [Leões descansando em uma árvore, Parque Nacional do Serengeti, Tanzânia (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2027-01-01 | [Big Ben à meia-noite na véspera de Ano-Novo, Londres, Inglaterra (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_PT-BR2636715556_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

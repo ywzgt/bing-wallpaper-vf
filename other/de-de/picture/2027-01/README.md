@@ -1,5 +1,5 @@
 ## Bing Wallpaper (2027-01)
-![](https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg&w=1000)Today: [Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008_UHD.jpg&w=1000)Today: [Die Mont-Blanc-Gruppe spiegelt sich in den Lacs des Cheserys, Chamonix, Haute-Savoie, Frankreich (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 |      |      |      |
 | :----: | :----: | :----: |
-|![](https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-01 [download 4k](https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)|
+|![](https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-02 [download 4k](https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)|![](https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-01 [download 4k](https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)|

@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-02 | [Massiccio del Monte Bianco riflesso nei Laghi di Chéserys, Chamonix, Alta Savoia, Francia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_IT-IT2347741312_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2027-01-01 | [Leoni che riposano su un albero, Parco Nazionale del Serengeti, Tanzania (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-31 | [Fuochi d’artificio a Capodanno, Torino (© MartiBstock/ShutterStock)](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
