@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-03 | [ツタンカーメンの黄金の棺、大エジプト博物館、ギザ、エジプト (© Mohamed el-Shahed/Getty Images)](https://www.bing.com/th?id=OHR.GoldenKing_JA-JP7325907580_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2027-01-02 | [シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2027-01-01 | [木の上で休むライオンたち、セレンゲティ国立公園、タンザニア (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
